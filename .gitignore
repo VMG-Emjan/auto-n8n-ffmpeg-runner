@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.mp4
+*.webm
+*.mkv
+*.mp3
+*.wav
+*.json
+!package.json
+.n8n/
+.DS_Store
+Thumbs.db
