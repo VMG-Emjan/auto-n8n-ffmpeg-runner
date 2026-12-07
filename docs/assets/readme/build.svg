@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Segoe UI,Arial">
+<rect width="800" height="420" rx="16" fill="#0d1b2a"/>
+<text x="30" y="45" fill="#f4c430" font-size="20" font-weight="600">/build: one folder becomes one video</text>
+<rect x="30" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<rect x="410" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<text x="50" y="105" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">POST /build {"folder":"216 - AUTO"}</text>
+<text x="50" y="131" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace"></text>
+<text x="50" y="157" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">216 - AUTO/</text>
+<text x="50" y="183" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ Owl yawns on a branch.mp4</text>
+<text x="50" y="209" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ Baby owl blinks.mp4</text>
+<text x="50" y="235" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">└ Owl turns its head.mp4</text>
+<text x="50" y="261" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace"></text>
+<text x="50" y="287" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">→ output.mp4  build.json</text>
+<text x="50" y="313" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">  attribution.txt edit_score.md</text>
+<text x="430" y="105" fill="#f4c430" font-size="14">What the render does</text>
+<text x="430" y="131" fill="#cfe1f5" font-size="14">File name = on-screen caption</text>
+<text x="430" y="157" fill="#cfe1f5" font-size="14">Most motion plays first</text>
+<text x="430" y="183" fill="#cfe1f5" font-size="14">Blurred copy fills 9:16</text>
+<text x="430" y="209" fill="#cfe1f5" font-size="14">Countdown 2,4,5,3 · #1 teaser</text>
+<text x="430" y="235" fill="#cfe1f5" font-size="14">Clips at -20 LUFS, mix -14</text>
+<text x="430" y="261" fill="#cfe1f5" font-size="14">True-peak limiter</text>
+</svg>

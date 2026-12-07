@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Segoe UI,Arial">
+<rect width="800" height="420" rx="16" fill="#0d1b2a"/>
+<text x="30" y="45" fill="#f4c430" font-size="20" font-weight="600">/vault-discover: CC clips into an inbox</text>
+<rect x="30" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<rect x="410" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<text x="50" y="105" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">POST /vault-discover</text>
+<text x="50" y="131" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">{"species":"owl",</text>
+<text x="50" y="157" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace"> "target_count":20}</text>
+<text x="50" y="183" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace"></text>
+<text x="50" y="209" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">inbox/  candidates</text>
+<text x="50" y="235" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">vault.json  source, licence,</text>
+<text x="50" y="261" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">            attribution</text>
+<text x="430" y="105" fill="#f4c430" font-size="14">Discovery, not judgement</text>
+<text x="430" y="131" fill="#cfe1f5" font-size="14">YouTube CC filter via yt-dlp</text>
+<text x="430" y="157" fill="#cfe1f5" font-size="14">Silent clips (≤ -50 dB) dropped</text>
+<text x="430" y="183" fill="#cfe1f5" font-size="14">Stops after ~9 min, resumable</text>
+<text x="430" y="209" fill="#cfe1f5" font-size="14"></text>
+<text x="430" y="235" fill="#cfe1f5" font-size="14">A person copies the keepers</text>
+<text x="430" y="261" fill="#cfe1f5" font-size="14">into a video folder</text>
+</svg>

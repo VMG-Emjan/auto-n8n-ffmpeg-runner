@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" font-family="Segoe UI, Helvetica, Arial, sans-serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#1b263b"/></linearGradient><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8fb3d9"/></marker></defs><rect width="1000" height="360" rx="18" fill="url(#bg)"/>
+<text x="500" y="52" text-anchor="middle" fill="#e0e6ed" font-size="22" font-weight="600">A person picks the clips. The runner edits the Top 5 short.</text>
+<rect x="40" y="110" width="220" height="130" rx="12" fill="#243b55" stroke="#4a6fa5"/>
+<text x="150" y="150" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">n8n workflow</text>
+<text x="150" y="178" text-anchor="middle" fill="#a9bcd0" font-size="13">HTTP Request node</text>
+<text x="150" y="196" text-anchor="middle" fill="#a9bcd0" font-size="13">POST :3939/build</text>
+<rect x="390" y="110" width="220" height="130" rx="12" fill="#243b55" stroke="#f4c430"/>
+<text x="500" y="150" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">ffmpeg-runner</text>
+<text x="500" y="178" text-anchor="middle" fill="#a9bcd0" font-size="13">server.js, Node built-ins</text>
+<text x="500" y="196" text-anchor="middle" fill="#a9bcd0" font-size="13">yt-dlp · ffmpeg · ffprobe</text>
+<rect x="740" y="110" width="220" height="130" rx="12" fill="#243b55" stroke="#4a6fa5"/>
+<text x="850" y="150" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">Vertical short</text>
+<text x="850" y="178" text-anchor="middle" fill="#a9bcd0" font-size="13">1080×1920 · ASS countdown</text>
+<text x="850" y="196" text-anchor="middle" fill="#a9bcd0" font-size="13">-14 LUFS · manifest</text>
+<line x1="262" y1="175" x2="378" y2="175" stroke="#8fb3d9" stroke-width="2" marker-end="url(#a)"/>
+<text x="320" y="165" text-anchor="middle" fill="#8fb3d9" font-size="12">HTTP</text>
+<line x1="612" y1="175" x2="728" y2="175" stroke="#8fb3d9" stroke-width="2" marker-end="url(#a)"/>
+<text x="670" y="165" text-anchor="middle" fill="#8fb3d9" font-size="12">render</text>
+<g font-size="14" fill="#e0e6ed">
+<rect x="140" y="280" width="220" height="40" rx="20" fill="#1f4e79"/>
+<text x="250" y="305" text-anchor="middle">Human-curated clips</text>
+<rect x="390" y="280" width="220" height="40" rx="20" fill="#1f4e79"/>
+<text x="500" y="305" text-anchor="middle">CC licence recorded</text>
+<rect x="640" y="280" width="220" height="40" rx="20" fill="#1f4e79"/>
+<text x="750" y="305" text-anchor="middle">No npm dependencies</text>
+</g></svg>
